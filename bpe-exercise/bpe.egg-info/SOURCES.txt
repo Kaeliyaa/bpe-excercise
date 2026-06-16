@@ -1,0 +1,13 @@
+setup.py
+bpe/__init__.py
+bpe/base.py
+bpe/basic_tokenizer.py
+bpe/gpt4.py
+bpe/regex_tokenizer.py
+bpe/test.py
+bpe.egg-info/PKG-INFO
+bpe.egg-info/SOURCES.txt
+bpe.egg-info/dependency_links.txt
+bpe.egg-info/requires.txt
+bpe.egg-info/top_level.txt
+tests/test.py

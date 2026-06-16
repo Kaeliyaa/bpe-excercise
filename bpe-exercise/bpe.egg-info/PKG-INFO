@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: bpe
+Version: 0.1
+Requires-Dist: regex
+Requires-Dist: tiktoken
+Dynamic: requires-dist
